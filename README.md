@@ -53,6 +53,7 @@ The app runs in a WebGL-capable browser. `pnpm smoke` runs the Playwright deskto
 
 Pull requests and pushes to `main` run GitHub Actions for type-checking, unit tests and the size-checked source build.
 
+
 ## Project map
 
 | Path | Responsibility |
